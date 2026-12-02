@@ -5,7 +5,7 @@ Tags:              ai, chatgpt, llms.txt, ai crawlers, share buttons
 Requires at least: 6.2
 Tested up to:      7.1
 Requires PHP:      8.0
-Stable tag:        5.14.2
+Stable tag:        5.14.3
 License:           GPL v2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -149,6 +149,9 @@ Tracking accepts only enabled platforms and published, non-protected posts. Clic
 7. Engagement settings: contextual labels and social proof
 
 == Changelog ==
+
+= 5.14.3 =
+* Changed: The admin sidebar menu now reads "AI Share" so the label fits on one line. The plugin name, settings and page titles are unchanged
 
 = 5.14.2 =
 * Changed: Google Analytics 4 and Google Tag Manager events are now opt-in and off by default on new installs (existing saved settings are kept). The Tag Manager data layer push now follows its setting too
@@ -310,6 +313,9 @@ Tracking accepts only enabled platforms and published, non-protected posts. Clic
 * Added: GTM and GA4 custom event integration
 
 == Upgrade Notice ==
+
+= 5.14.3 =
+Shorter admin menu label. No settings or data changes.
 
 = 5.14.2 =
 New installs start with Google Analytics and Tag Manager events turned off. Existing sites keep their saved settings.

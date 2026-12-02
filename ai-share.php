@@ -3,7 +3,7 @@
  * Plugin Name:       Bilmar AI Share
  * Plugin URI:        https://bilmartech.com/ai-share/
  * Description:       Your content: readable by humans, shareable to AI, and structured for agents. One-click sharing to ChatGPT, Claude, Perplexity, Grok, and Google AI, plus llms.txt, per-page Markdown, and an Open Knowledge Format (OKF) bundle so AI systems can crawl, cite, and understand your site.
- * Version:           5.14.2
+ * Version:           5.14.3
  * Requires at least: 6.2
  * Requires PHP:      8.0
  * Author:            Bilmar Technologies
@@ -18,7 +18,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('AI_SHARE_VERSION', '5.14.2');
+define('AI_SHARE_VERSION', '5.14.3');
 define('AI_SHARE_PLUGIN_FILE', __FILE__);
 define('AI_SHARE_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('AI_SHARE_PLUGIN_URL', plugin_dir_url(__FILE__));

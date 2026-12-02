@@ -1,6 +1,6 @@
 # Bilmar AI Share WordPress Plugin
 
-Version: 5.14.2
+Version: 5.14.3
 
 A powerful WordPress plugin that enables sharing content with AI platforms like ChatGPT, Claude, Perplexity, Grok, and Google AI for analysis and summarization.
 

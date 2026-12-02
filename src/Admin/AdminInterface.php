@@ -65,7 +65,7 @@ class AdminInterface {
    public function addMenu(): void {
         add_menu_page(
             'Bilmar AI Share',
-            'Bilmar AI Share',
+            'AI Share',
             'manage_options',
             'bilmar-ai-share',
             [$this, 'renderPage'],
