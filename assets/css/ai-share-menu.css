@@ -1,0 +1,14 @@
+/* Bilmar AI Share admin menu icon (loaded on every admin screen). */
+#adminmenu #toplevel_page_bilmar-ai-share .wp-menu-image::before {
+    content: "" !important;
+    background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NiA1NiIgZmlsbD0ibm9uZSI+PGNpcmNsZSBjeD0iMjIiIGN5PSIyOCIgcj0iMTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHRleHQgeD0iMjIiIHk9IjMzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjkwMCIgZmlsbD0id2hpdGUiPkFJPC90ZXh0PjxjaXJjbGUgY3g9IjM2IiBjeT0iMjgiIHI9IjIuNSIgZmlsbD0id2hpdGUiLz48Y2lyY2xlIGN4PSI0NCIgY3k9IjIwIiByPSIzLjUiIGZpbGw9IndoaXRlIi8+PGNpcmNsZSBjeD0iNDQiIGN5PSIzNiIgcj0iMy41IiBmaWxsPSJ3aGl0ZSIvPjxsaW5lIHgxPSIzOCIgeTE9IjI2IiB4Mj0iNDEiIHkyPSIyMiIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIzOCIgeTE9IjMwIiB4Mj0iNDEiIHkyPSIzNCIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==") !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: 35px auto !important;
+    float: left !important;
+    width: 45px !important;
+    height: 22px !important;
+    font: normal 20px/1 dashicons !important;
+    mask-image: none !important;
+    -webkit-mask-image: none !important;
+}
